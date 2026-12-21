@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Service Temporarily Suspended | Payment Pending</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: radial-gradient(circle at top, #1e293b 0%, #0f172a 55%, #020617 100%);
+      color: #f1f5f9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      line-height: 1.6;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 560px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 20px;
+      padding: 40px 32px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+
+    .icon-wrap {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fbbf24;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      color: #fcd34d;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+
+    .domain {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      color: #cbd5e1;
+      background: rgba(30, 41, 59, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 8px;
+      padding: 4px 12px;
+      margin-bottom: 20px;
+    }
+
+    .message {
+      color: #cbd5e1;
+      font-size: 15px;
+      margin-bottom: 28px;
+    }
+
+    .contact-box {
+      background: rgba(30, 41, 59, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 14px;
+      padding: 22px 20px;
+      margin-bottom: 24px;
+      text-align: left;
+    }
+
+    .contact-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #94a3b8;
+      margin-bottom: 8px;
+    }
+
+    .company-name {
+      font-size: 18px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 0;
+      font-size: 15px;
+      color: #e2e8f0;
+      word-break: break-word;
+    }
+
+    .contact-row + .contact-row {
+      border-top: 1px solid rgba(148, 163, 184, 0.12);
+    }
+
+    .contact-row a {
+      color: #fcd34d;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-row a:hover {
+      text-decoration: underline;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-bottom: 22px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.94;
+    }
+
+    .btn-primary {
+      background: #f59e0b;
+      color: #0f172a;
+    }
+
+    .btn-secondary {
+      background: rgba(148, 163, 184, 0.14);
+      color: #f8fafc;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+    }
+
+    .note {
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 30px 20px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+
+      .actions .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <div class="icon-wrap" aria-hidden="true">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 9v4"></path>
+        <path d="M12 17h.01"></path>
+        <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+      </svg>
+    </div>
+
+    <div class="badge">Service Temporarily Suspended</div>
+    <h1>Website Unavailable — Pending Payment</h1>
+    <div class="domain">awesomemomocorner.in</div>
+
+    <p class="message">
+      This website is temporarily offline due to a pending payment. All website files and data remain safely preserved and will be restored promptly once the payment is cleared and confirmed.
+    </p>
+
+    <section class="contact-box" aria-label="Restoration Contact Details">
+      <div class="contact-title">To Restore This Website, Please Contact</div>
+      <div class="company-name">DDL Group Private Limited</div>
+
+      <div class="contact-row">
+        <span aria-hidden="true">&#128222;</span>
+        <span>Phone: <a href="tel:751067843">751067843</a></span>
+      </div>
+
+      <div class="contact-row">
+        <span aria-hidden="true">&#9993;&#65039;</span>
+        <span>Email: <a href="mailto:contact@ddlgroup.in?subject=Website%20Restoration%20-%20awesomemomocorner.in">contact@ddlgroup.in</a></span>
+      </div>
+    </section>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="tel:751067843">Call Now</a>
+      <a class="btn btn-secondary" href="mailto:contact@ddlgroup.in?subject=Website%20Restoration%20-%20awesomemomocorner.in">Email DDL Group</a>
+    </div>
+
+    <p class="note">
+      If payment has already been completed, please share your payment confirmation with DDL Group Private Limited for immediate restoration.
+    </p>
+  </main>
+</body>
+</html>
